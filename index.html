@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concurso de Bolsas - Ensino Médio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="header">
+            <img src="CEC - Logo 02.png" alt="Logo da Escola" class="logo">
+            <h1>Seleção de Bolsas - Ensino Médio</h1>
+            <p class="subtitle">Inscrição para o Processo Seletivo de Bolsas de Estudo</p>
+        </div>
+
+        <form id="bolsaForm">
+
+            <h2>Dados do Responsável</h2>
+            <label for="responsavelNome">Nome Completo do Responsável:</label>
+            <input type="text" id="responsavelNome" name="responsavelNome" required>
+
+            <label for="responsavelEmail">E-mail:</label>
+            <input type="email" id="responsavelEmail" name="responsavelEmail" required>
+
+            <label for="responsavelTelefone">Telefone (WhatsApp):</label>
+            <input type="tel" id="responsavelTelefone" name="responsavelTelefone" required>
+
+            <h2>Dados do Aluno</h2>
+            <label for="alunoNome">Nome Completo do Aluno:</label>
+            <input type="text" id="alunoNome" name="alunoNome" required>
+
+            <label for="alunoNascimento">Data de Nascimento:</label>
+            <input type="date" id="alunoNascimento" name="alunoNascimento" required>
+
+            <label for="alunoEscola">Escola Atual:</label>
+            <input type="text" id="alunoEscola" name="alunoEscola" required>
+
+            <label for="serie">Série que irá cursar em 2026:</label>
+            <select id="serie" name="serie" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="1º Ano">1ª Série</option>
+                <option value="2º Ano">2ª Série</option>
+                <option value="3º Ano">3ª Série</option>
+            </select>
+
+            <h2>Seleção da Prova</h2>
+            <label for="modalidadeProva">Modalidade:</label>
+            <select id="modalidadeProva" name="modalidadeProva" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="Presencial">Presencial</option>
+            </select>
+
+            <button type="submit">Enviar Inscrição</button>
+        </form>
+
+        <p class="success-msg" id="successMsg" style="display: none;">
+            Inscrição enviada com sucesso!
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
